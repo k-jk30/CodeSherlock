@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "shop/orders.py", line 61, in create_order
+    apply_coupon(order)
+RuntimeError: discount calculation failed
+    coupon code was expired
+2026-12-21 02:15:00,000 INFO shop.orders - request complete

@@ -1,0 +1,3 @@
+"""Wrap an LLM with JSON-structured responses and response caching."""
+
+# def analyze_incident(prompt: str) -> dict[str, object]: ...

@@ -1,0 +1,3 @@
+"""Use ast to extract a failing function and its callers and callees."""
+
+# def locate_code(repo_root: str, file_path: str, line: int) -> dict[str, object]: ...

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "shop/app.py", line 24, in dispatch_request
+    return self.view_functions[rule.endpoint](**view_args)
+  File "shop/orders.py", line 53, in create_order
+    amount = discounts.apply_discount(order)
+  File "shop/discounts.py", line 21, in apply_discount
+    return order.discount.amount
+AttributeError: 'NoneType' object has no attribute 'discount'

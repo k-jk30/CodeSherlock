@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "shop/app.py", line 18, in dispatch_request
+    return self.view_functions[rule.endpoint](**view_args)
+  File "shop/orders.py", line 42, in create_order
+    total = calculate_total(items, quantity)
+  File "shop/orders.py", line 17, in calculate_total
+    return item['price'] * quantity
+KeyError: 'price'

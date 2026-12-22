@@ -1,0 +1,42 @@
+2026-12-21 02:14:00,001 INFO shop.orders - loading orders
+2026-12-21 02:14:00,002 INFO shop.orders - request received
+2026-12-21 02:14:00,003 INFO shop.orders - validating customer
+2026-12-21 02:14:00,004 INFO shop.orders - loading cart
+2026-12-21 02:14:00,005 INFO shop.orders - checking inventory
+2026-12-21 02:14:00,006 INFO shop.orders - inventory ready
+2026-12-21 02:14:00,007 INFO shop.orders - calculating subtotal
+2026-12-21 02:14:00,008 INFO shop.orders - subtotal ready
+2026-12-21 02:14:00,009 INFO shop.orders - applying coupon
+2026-12-21 02:14:00,010 INFO shop.orders - checking coupon expiry
+2026-12-21 02:14:00,011 INFO shop.orders - building response
+2026-12-21 02:14:00,012 INFO shop.orders - response metadata ready
+2026-12-21 02:14:00,013 INFO shop.orders - selecting page
+2026-12-21 02:14:00,014 INFO shop.orders - page selection ready
+2026-12-21 02:14:00,015 INFO shop.orders - serializing results
+2026-12-21 02:14:00,016 INFO shop.orders - serialization complete
+2026-12-21 02:14:00,017 INFO shop.orders - writing audit event
+2026-12-21 02:14:00,018 INFO shop.orders - audit event written
+2026-12-21 02:14:00,019 INFO shop.orders - preparing pagination
+2026-12-21 02:14:00,020 INFO shop.orders - pagination options ready
+2026-12-21 02:14:00,021 INFO shop.orders - checking page limit
+2026-12-21 02:14:00,022 INFO shop.orders - page limit checked
+2026-12-21 02:14:00,023 INFO shop.orders - rendering template
+2026-12-21 02:14:00,024 INFO shop.orders - template loaded
+2026-12-21 02:14:00,025 INFO shop.orders - finalizing response
+2026-12-21 02:14:00,026 INFO shop.orders - response finalized
+2026-12-21 02:14:00,027 INFO shop.orders - request complete
+2026-12-21 02:14:07,123 ERROR shop.orders - Traceback (most recent call last):
+2026-12-21 02:14:07,124 ERROR shop.orders -   File "shop/app.py", line 31, in dispatch_request
+2026-12-21 02:14:07,125 ERROR shop.orders -     return self.view_functions[rule.endpoint](**view_args)
+2026-12-21 02:14:07,126 ERROR shop.orders -   File "shop/pagination.py", line 14, in get_page
+2026-12-21 02:14:07,127 ERROR shop.orders -     raise ValueError("invalid page number")
+2026-12-21 02:14:07,128 ERROR shop.orders - ValueError: invalid page number
+2026-12-21 02:14:07,129 INFO shop.orders - request failed
+2026-12-21 02:14:07,130 INFO shop.orders - returning error response
+2026-12-21 02:14:07,131 INFO shop.orders - error response recorded
+2026-12-21 02:14:07,132 INFO shop.orders - request closed
+2026-12-21 02:14:07,133 INFO shop.orders - worker idle
+2026-12-21 02:14:07,134 INFO shop.orders - waiting for request
+2026-12-21 02:14:07,135 INFO shop.orders - cleanup complete
+2026-12-21 02:14:07,136 INFO shop.orders - metrics flushed
+2026-12-21 02:14:07,137 INFO shop.orders - shutdown hook skipped

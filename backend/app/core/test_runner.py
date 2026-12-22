@@ -1,0 +1,3 @@
+"""Apply a patch in a temporary repository copy and run pytest via subprocess."""
+
+# def apply_and_test(repo_path: str, patch: str, timeout: int = 60) -> dict[str, object]: ...

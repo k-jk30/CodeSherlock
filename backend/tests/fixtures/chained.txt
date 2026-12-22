@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "shop/orders.py", line 40, in create_order
+    load_coupon(code)
+  File "shop/discounts.py", line 12, in load_coupon
+    raise KeyError(code)
+KeyError: 'SAVE10'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "shop/orders.py", line 44, in create_order
+    apply_discount(order)
+  File "shop/discounts.py", line 28, in apply_discount
+    raise RuntimeError("could not apply discount")
+RuntimeError: could not apply discount

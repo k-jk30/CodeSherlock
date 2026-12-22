@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "shop/app.py", line 18, in dispatch_request
+    return self.view_functions[rule.endpoint](**view_args)
+  File "shop/orders.py", line 88, in average_order_value
+    return total / len(orders)
+ZeroDivisionError: division by zero
